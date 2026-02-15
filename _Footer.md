@@ -1,1 +1,0 @@
-lojinhadosautistas.github.io/web/
